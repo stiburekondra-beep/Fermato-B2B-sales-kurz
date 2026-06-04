@@ -9,35 +9,23 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --rajce:#E23B2E;        /* fermato tomato red */
-    --rajce-tmava:#B62A20;
-    --bazalka:#4A8C5A;      /* basil green – accent only */
-    --citron:#F4B43C;       /* lemon accent */
-    --bila:#FFFFFF;
-    --teple:#FFF5F1;        /* very light warm tint for alt sections */
-    --uhel:#241F1C;         /* near-black text */
-    --seda:#6E655E;
-    --linka:#F0E4DD;
+    --rajce:#E23B2E;--rajce-tmava:#B62A20;--bazalka:#4A8C5A;--citron:#F4B43C;
+    --bila:#FFFFFF;--teple:#FFF5F1;--uhel:#241F1C;--seda:#6E655E;--linka:#F0E4DD;
     --stin:0 12px 34px rgba(36,31,28,.08);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{
-    font-family:'Poppins',-apple-system,Segoe UI,Tahoma,sans-serif;
-    color:var(--uhel);background:var(--bila);line-height:1.65;
-    -webkit-font-smoothing:antialiased;
-  }
-  /* ---------- NAV ---------- */
+  body{font-family:'Poppins',-apple-system,Segoe UI,Tahoma,sans-serif;
+    color:var(--uhel);background:var(--bila);line-height:1.65;-webkit-font-smoothing:antialiased}
   nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
     backdrop-filter:blur(8px);border-bottom:1px solid var(--linka)}
   .nav-in{max-width:1120px;margin:0 auto;padding:.7rem 1.2rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
   .logo{font-weight:800;color:var(--rajce);font-size:1.3rem;letter-spacing:-.5px;line-height:1;white-space:nowrap}
   .logo small{display:block;font-size:.62rem;font-weight:600;color:var(--bazalka);letter-spacing:2px;text-transform:lowercase}
   .nav-links{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto}
-  .nav-links a{text-decoration:none;color:var(--uhel);font-size:.82rem;font-weight:600;
-    padding:.35rem .7rem;border-radius:20px;transition:.2s}
+  .nav-links a{text-decoration:none;color:var(--uhel);font-size:.8rem;font-weight:600;
+    padding:.35rem .65rem;border-radius:20px;transition:.2s}
   .nav-links a:hover{background:var(--rajce);color:#fff}
-  /* ---------- HERO ---------- */
   header.hero{background:linear-gradient(135deg,var(--rajce) 0%,var(--rajce-tmava) 100%);
     color:#fff;padding:5rem 1.2rem 4.5rem;text-align:center;position:relative;overflow:hidden}
   header.hero::after{content:"🍅🥗🌿🫙";position:absolute;font-size:8rem;opacity:.08;
@@ -48,7 +36,6 @@
   header.hero p.lead{font-size:clamp(1.05rem,2.5vw,1.3rem);max-width:660px;margin:0 auto;opacity:.96;font-weight:400}
   .hero-meta{margin-top:2rem;font-size:.85rem;opacity:.85;font-weight:500}
   .chutnato{font-style:italic;font-weight:700}
-  /* ---------- LAYOUT ---------- */
   main{max-width:1120px;margin:0 auto;padding:0 1.2rem}
   section{padding:3.6rem 0;border-bottom:1px solid var(--linka)}
   section.alt{background:var(--teple);border-radius:24px;padding:3.2rem 2rem;margin:2.4rem 0;border:none}
@@ -60,7 +47,6 @@
   .sub{color:var(--seda);font-size:1.05rem;max-width:700px;margin-bottom:1.8rem}
   h3{font-size:1.12rem;margin-bottom:.4rem;color:var(--rajce-tmava);font-weight:700}
   p{margin-bottom:.9rem}
-  /* ---------- CARDS ---------- */
   .grid{display:grid;gap:1.1rem}
   .g2{grid-template-columns:repeat(2,1fr)}
   .g3{grid-template-columns:repeat(3,1fr)}
@@ -75,7 +61,6 @@
   .pill{display:inline-block;background:#fff;color:var(--uhel);border:1px solid var(--linka);
     padding:.3rem .8rem;border-radius:20px;font-size:.8rem;font-weight:600;margin:.18rem .25rem .18rem 0}
   .pill.red{background:var(--rajce);color:#fff;border-color:var(--rajce)}
-  /* ---------- ANO/NE ---------- */
   .vs{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
   @media(max-width:760px){.vs{grid-template-columns:1fr}}
   .box{border-radius:18px;padding:1.4rem;box-shadow:var(--stin)}
@@ -88,7 +73,6 @@
   .box li:first-of-type{border-top:none}
   .box.ano li::before{content:"✓";position:absolute;left:0;color:var(--bazalka);font-weight:800}
   .box.ne li::before{content:"✕";position:absolute;left:0;color:var(--rajce);font-weight:800}
-  /* ---------- FORMULA ---------- */
   .formula{display:flex;align-items:stretch;gap:.8rem;flex-wrap:wrap;margin:1.4rem 0}
   .formula .step{flex:1;min-width:160px;background:#fff;border-radius:16px;padding:1.1rem;
     box-shadow:var(--stin);border-left:5px solid var(--citron)}
@@ -96,23 +80,19 @@
   .formula .step .val{font-weight:600;color:var(--uhel);margin-top:.2rem;font-size:.95rem}
   .arrow{align-self:center;font-size:1.6rem;color:var(--rajce);font-weight:800}
   @media(max-width:760px){.arrow{transform:rotate(90deg);align-self:center}}
-  /* ---------- SAY ---------- */
   .say{background:var(--bazalka);color:#fff;border-radius:18px;padding:1.6rem 1.9rem;
     font-size:1.15rem;font-weight:600;margin:1.4rem 0;position:relative;line-height:1.5}
   .say.red{background:var(--rajce)}
   .say::before{content:"„";font-size:3.5rem;position:absolute;left:.6rem;top:-.4rem;opacity:.3}
   .say small{display:block;font-weight:400;opacity:.9;font-size:.85rem;margin-top:.5rem}
-  /* ---------- STATS ---------- */
   .stat{text-align:center;padding:1.2rem}
   .stat .num{font-size:2.6rem;font-weight:800;color:var(--rajce);line-height:1}
   .stat .num.green{color:var(--bazalka)}
   .stat .txt{font-size:.9rem;color:#4a443d;margin-top:.4rem}
-  /* ---------- CHECKLIST ---------- */
   .check{background:#fff;border-radius:18px;padding:1.6rem 1.9rem;box-shadow:var(--stin);border:1px solid var(--linka)}
   .check li{list-style:none;padding:.55rem 0 .55rem 2rem;position:relative;border-top:1px solid var(--linka);font-weight:500}
   .check li:first-child{border-top:none}
   .check li::before{content:"☐";position:absolute;left:0;font-size:1.2rem;color:var(--bazalka)}
-  /* ---------- FOOTER ---------- */
   footer{background:var(--uhel);color:#f3ece6;text-align:center;padding:3.4rem 1.2rem}
   footer .big{font-size:1.7rem;font-weight:800;margin-bottom:.2rem}
   footer .big span{color:#8fd09c}
@@ -129,10 +109,13 @@
     <div class="nav-links">
       <a href="#dojem">První dojem</a>
       <a href="#ctyri">4× F</a>
+      <a href="#pribeh">Příběh</a>
       <a href="#orientace">Čti zákazníka</a>
+      <a href="#otvirak">Otvírák</a>
       <a href="#vyhody">Jazyk výhod</a>
       <a href="#aktivni">Aktivní prodej</a>
       <a href="#ochutnavka">Ochutnávka</a>
+      <a href="#namitky">Námitky</a>
       <a href="#regal">Regál</a>
       <a href="#shrnuti">Tahák</a>
     </div>
@@ -170,7 +153,7 @@
     </div>
   </section>
 
-  <!-- PRVNÍ DOJEM -->
+  <!-- 1 · PRVNÍ DOJEM -->
   <section id="dojem">
     <span class="sec-num">1</span>
     <h2>První dojem padne dřív, <span class="accent">než cokoliv řekneš</span></h2>
@@ -184,7 +167,7 @@
     <div class="say">Co dáváš, to dostaneš.<small>Když na lidi vyzařuješ pohodu a chuť, vrací se ti to. Nálada je nakažlivá — oběma směry.</small></div>
   </section>
 
-  <!-- 4Ú -->
+  <!-- 2 · 4× F -->
   <section id="ctyri" class="alt">
     <span class="sec-num">2</span>
     <h2>Čtyři <span class="accent">F</span> jako Fermato</h2>
@@ -195,11 +178,27 @@
       <div class="card"><h3>F · Fakta</h3><p>Znáš svůj produkt a mluvíš k věci. Doporučíš podloženě — kdo ví, co prodává, tomu zákazník věří.</p></div>
       <div class="card"><h3>F · Feeling</h3><p>Vycítíš, co zákazník potřebuje — co říká, kam kouká, jakou má náladu — a nabídneš mu přesně to pravé.</p></div>
     </div>
+    <div class="say red">Forma · Férovost · Fakta · Feeling — tvůj kompas u každého zákazníka.</div>
   </section>
 
-  <!-- ORIENTACE -->
-  <section id="orientace">
+  <!-- 3 · PŘÍBĚH -->
+  <section id="pribeh">
     <span class="sec-num">3</span>
+    <h2>Prodávej <span class="accent">příběh</span>, ne jen zálivku</h2>
+    <p class="sub">U poctivé značky na trhu prodává „proč". Lidi nekoupí jen omáčku — koupí příběh, kterému věří. Měj ho v malíčku a řekni ho klidně do deseti vteřin.</p>
+    <div class="say red">„Tohle jsou fermentovaná rajčata — žádná éčka, jen poctivá práce. Měníme zeleninu z povinnosti na radost. Ochutnejte, proč si nás lidi pamatují."
+      <small>Tvůj desetivteřinový příběh. Nauč se ho nazpaměť a říkej ho s jiskrou.</small>
+    </div>
+    <div class="grid g3">
+      <div class="card"><span class="ico">🫙</span><h3>Fermentace = chuť</h3><p>Kvašením vznikne hluboká, plná chuť, kterou obyčejná zálivka z police nemá. To je tvůj hlavní trumf.</p></div>
+      <div class="card"><span class="ico">🌿</span><h3>Poctivé složení</h3><p>100 % přírodní, bez konzervantů a zbytečností. Přesně to, co dnes lidi u jídla hledají.</p></div>
+      <div class="card"><span class="ico">❤️</span><h3>Radost ze zeleniny</h3><p>Neprodáváš omáčku — prodáváš lepší jídlo a chuť, na kterou se těší celá rodina.</p></div>
+    </div>
+  </section>
+
+  <!-- 4 · ČTI ZÁKAZNÍKA -->
+  <section id="orientace" class="alt">
+    <span class="sec-num">4</span>
     <h2>Nejdřív <span class="accent">čti zákazníka</span>, pak nabízej</h2>
     <p class="sub">Špatný prodejce řekne: „Prodám ti všechno, co mám!" a zákazník uteče. Dobrý se nejdřív zeptá očima: „Co potřebuješ?" — a teprve pak nabídne to jedno správné.</p>
     <div class="formula">
@@ -214,9 +213,38 @@
     <p>Když zákazník cítí, že mu <strong>rozumíš</strong>, má pocit, že doporučení bylo jen pro něj. A to je přesně ten okamžik, kdy řekne „tak jo, beru".</p>
   </section>
 
-  <!-- JAZYK VÝHOD -->
+  <!-- 5 · OTVÍRÁK -->
+  <section id="otvirak">
+    <span class="sec-num">5</span>
+    <h2>První věta, kterou <span class="accent">zastavíš kolemjdoucího</span></h2>
+    <p class="sub">Na trhu rozhodují první vteřiny. „Dobrý den, chcete ochutnat?" svádí k rychlému „ne, díky". Lepší je věta, která zaujme a na kterou se nedá jen tak mávnout rukou.</p>
+    <div class="say red">„Pojďte ochutnat nejlepší rajčatovou zálivku na světě!"
+      <small>Sebevědomé, hravé, neodmítnutelné. Zvědavost udělá zbytek — kdo by si nechtěl ověřit tak velké tvrzení?</small>
+    </div>
+    <div class="vs">
+      <div class="box ne">
+        <h3 class="ne">Slabé otvíráky — snadné „ne"</h3>
+        <ul>
+          <li>„Dobrý den, chcete ochutnat?"</li>
+          <li>„Nedáte si?"</li>
+          <li>„Můžu vám něco nabídnout?"</li>
+        </ul>
+      </div>
+      <div class="box ano">
+        <h3 class="ano">Silné otvíráky — vzbudí zvědavost</h3>
+        <ul>
+          <li>„Pojďte ochutnat nejlepší rajčatovou zálivku na světě!"</li>
+          <li>„Ochutnejte, jak chutná opravdové rajče."</li>
+          <li>„Vsadím se, že tohle jste ještě nejedli."</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:1.2rem">Úsměv + oční kontakt + lžička v ruce = otvírák funguje skoro sám. 🥄</p>
+  </section>
+
+  <!-- 6 · JAZYK VÝHOD -->
   <section id="vyhody" class="alt">
-    <span class="sec-num">4</span>
+    <span class="sec-num">6</span>
     <h2>Mluv <span class="accent">jazykem výhod</span>, ne složení</h2>
     <p class="sub">Zákazníka nezajímá, co v tom je. Zajímá ho, co z toho bude mít on. Každý produkt umíš popsat ve třech krocích — a prodává vždycky ten třetí.</p>
     <div class="formula">
@@ -240,9 +268,9 @@
     </div>
   </section>
 
-  <!-- AKTIVNÍ PRODEJ -->
+  <!-- 7 · AKTIVNÍ PRODEJ -->
   <section id="aktivni">
-    <span class="sec-num">5</span>
+    <span class="sec-num">7</span>
     <h2>Aktivní prodej vs. <span class="accent">„nedáte si ještě něco?"</span></h2>
     <p class="sub">Největší rozdíl mezi prodejcem a obsluhou. Pasivní nabídka se dá odmítnout jedním slovem. Konkrétní aktivní nabídka s výhodou prodává.</p>
     <div class="vs">
@@ -260,7 +288,7 @@
         <ul>
           <li>„K těm rajčatům zkuste naši Klasiku, krásně je oživí."</li>
           <li>„Ochutnejte Chilli Crunch — dá jiskru i obyčejné rýži."</li>
-          <li>„Doporučuju Klasiku, je teď nejoblíbenější."</li>
+          <li>„Doporučuju Bazalku, je teď nejoblíbenější."</li>
           <li>„Vezměte dvě, jedna jako dárek — všichni se po ní ptají."</li>
         </ul>
       </div>
@@ -281,9 +309,9 @@
     </div>
   </section>
 
-  <!-- OCHUTNÁVKA -->
+  <!-- 8 · OCHUTNÁVKA -->
   <section id="ochutnavka" class="alt">
-    <span class="sec-num">6</span>
+    <span class="sec-num">8</span>
     <h2>Ochutnávka je <span class="accent">tvoje supermoc</span></h2>
     <p class="sub">U jídla máš výhodu, kterou jiní prodejci nemají: zákazník to může <strong>ochutnat</strong>. Chuť přesvědčí líp než tisíc slov. Využívej to naplno.</p>
     <div class="grid g3">
@@ -294,15 +322,33 @@
     <h3>Spoj, co k sobě patří (víc prodáš)</h3>
     <p class="sub" style="margin-bottom:1rem">Lidé rádi kupují páry. Když si berou jedno, nabídni logický doplněk.</p>
     <div class="grid g3">
-      <div class="card"><p><strong>Bere rajčatovou zálivku</strong> → Orleánský ocet nebo druhá příchuť „na obměnu".</p></div>
+      <div class="card"><p><strong>Bere rajčatovou zálivku</strong> → Orleánský ocet nebo druhá příchuť na obměnu (Bazalka, Citron, Chilli).</p></div>
       <div class="card"><p><strong>Bere Chilli Crunch</strong> → „skvělý i na vajíčka a rýži, ne jen na salát".</p></div>
-      <div class="card"><p><strong>Kupuje jako dárek</strong> → dárkový set místo jedné lahvičky.</p></div>
+      <div class="card"><p><strong>Kupuje jako dárek</strong> → Testovací set místo jedné lahvičky.</p></div>
     </div>
   </section>
 
-  <!-- DŮVODY NÁKUPU + STATY -->
-  <section id="duvody">
-    <span class="sec-num">7</span>
+  <!-- 9 · NÁMITKY -->
+  <section id="namitky">
+    <span class="sec-num">9</span>
+    <h2>Když zákazník <span class="accent">zaváhá</span> (hlavně u ceny)</h2>
+    <p class="sub">Fermato je poctivé — a to něco stojí. „To je drahé" uslyšíš často, ale není to konec, je to příležitost. Nikdy se nehádej a nesnižuj cenu. Otoč to na hodnotu.</p>
+    <div class="grid g3">
+      <div class="card"><span class="ico">💎</span><h3>„To je drahé"</h3><p>Nemluv o ceně, mluv o hodnotě: „Je to ručně dělané z poctivých surovin — proto to tak chutná."</p></div>
+      <div class="card"><span class="ico">🍽️</span><h3>Přepočítej na porci</h3><p>„Lahvička vydrží spoustu salátů — vyjde to na pár korun na talíř a žádné éčka navíc."</p></div>
+      <div class="card"><span class="ico">🥄</span><h3>Vrať to k chuti</h3><p>„Ochutnejte a řekněte mi, jestli to za to nestojí." Chuť přebije cenu pokaždé.</p></div>
+    </div>
+    <div class="say">Levné zklame jednou. Dobré potěší pokaždé.<small>Cena se zapomene, chuť a pocit zůstanou.</small></div>
+    <h3>Další časté námitky</h3>
+    <div class="grid g2">
+      <div class="card"><p><strong>„Nemám čas."</strong> → „Stačí vteřina — jen ochutnejte." Rychlá lžička nikoho nezdrží.</p></div>
+      <div class="card"><p><strong>„Už nějakou doma mám."</strong> → „Tak zkuste jinou příchuť na obměnu — Bazalku, Citron nebo Chilli."</p></div>
+    </div>
+  </section>
+
+  <!-- 10 · DŮVODY NÁKUPU -->
+  <section id="duvody" class="alt">
+    <span class="sec-num">10</span>
     <h2>Proč lidé <span class="accent">vlastně kupují</span></h2>
     <p class="sub">Rozhoduje rozum i cit — a cit většinou vyhrává. Trefíš-li ten správný důvod, prodáš. U Fermata jich máš spoustu.</p>
     <div class="grid g4">
@@ -322,9 +368,9 @@
     </div>
   </section>
 
-  <!-- KDY NENABÍZET -->
-  <section id="kdy" class="alt">
-    <span class="sec-num">8</span>
+  <!-- 11 · KDY NENABÍZET -->
+  <section id="kdy">
+    <span class="sec-num">11</span>
     <h2>Kdy <span class="accent">nenabízet</span> (taky důležité)</h2>
     <p class="sub">Citlivost je profesionalita. Tlačit ve špatnou chvíli pokazí víc, než kolik prodáš. Drž se zdravého rozumu.</p>
     <div class="grid g3">
@@ -337,9 +383,21 @@
     </div>
   </section>
 
-  <!-- REGÁL -->
+  <!-- 12 · PO NÁKUPU -->
+  <section id="ponakupu" class="alt">
+    <span class="sec-num">12</span>
+    <h2>Nákup <span class="accent">nekončí u pokladny</span></h2>
+    <p class="sub">Spokojený zákazník je tvoje nejlepší reklama. Pár vteřin navíc na konci rozhodne, jestli se vrátí — a jestli to řekne dalším.</p>
+    <div class="grid g3">
+      <div class="card"><span class="ico">🙏</span><h3>Poděkuj a usměj se</h3><p>Vřelé rozloučení je poslední dojem, který si zákazník odnese domů. Ať je dobrý.</p></div>
+      <div class="card"><span class="ico">🔁</span><h3>Pozvi ho zpátky</h3><p>„Příště zkuste jinou příchuť — Bazalku nebo Citron." Dáváš mu konkrétní důvod k návratu.</p></div>
+      <div class="card"><span class="ico">📱</span><h3>Řekni, kde tě najde</h3><p>E-shop fermato.cz a Instagram — ať může objednat i z domova a doporučit nás dál.</p></div>
+    </div>
+  </section>
+
+  <!-- 13 · REGÁL -->
   <section id="regal">
-    <span class="sec-num">9</span>
+    <span class="sec-num">13</span>
     <h2>Bonus: jak <span class="accent">postavit regál</span>, aby prodával</h2>
     <p class="sub">Když nestojíš za pultem, prodává za tebe police. Pár pravidel, která fungují v každém obchodě — od farmářského krámku po velký řetězec.</p>
     <div class="grid g2">
@@ -352,18 +410,21 @@
     </div>
   </section>
 
-  <!-- SHRNUTÍ -->
+  <!-- 14 · TAHÁK -->
   <section id="shrnuti" class="alt">
-    <span class="sec-num">10</span>
+    <span class="sec-num">14</span>
     <h2>Tahák — <span class="accent">vytiskni a měj u stánku</span></h2>
     <p class="sub">Celá kapitola na pár řádků. Před každou směnou si projeď, během prodeje se k tomu vracej.</p>
     <ul class="check">
       <li>Úsměv, oční kontakt, narovnaný postoj — první dojem rozhoduje za 4 vteřiny.</li>
+      <li>Zastav kolemjdoucího odvážnou větou: „Pojďte ochutnat nejlepší rajčatovou zálivku na světě!"</li>
+      <li>Prodávej příběh: fermentovaná rajčata, poctivě, radost ze zeleniny.</li>
       <li>Nejdřív čti zákazníka, pak nabídni to <em>jedno</em> správné.</li>
       <li>Mluv jazykem výhod: „díky tomu…", „to vám umožní…".</li>
-      <li>Nabízej konkrétně a aktivně: „Ochutnejte…", „Doporučuju…" — nikdy „nedáte si ještě něco?".</li>
+      <li>Nabízej konkrétně: „Ochutnejte…", „Doporučuju…" — nikdy „nedáte si ještě něco?".</li>
+      <li>„Drahé"? Mluv o hodnotě, přepočítej na porci, vrať to k chuti.</li>
       <li>Dej ochutnat. Chuť prodá víc než slova.</li>
-      <li>Spoj, co k sobě patří (zálivka + ocet, jedna + dárek).</li>
+      <li>Na konci poděkuj, pozvi zpátky, řekni kde tě najdou.</li>
       <li>Odmítl? Mile poděkuj a konec. Citlivost je profík.</li>
     </ul>
     <div class="say red" style="margin-top:1.8rem">Ber prodej jako způsob, jak zákazníkovi pomoct.<br>Pak tě bude mít rád — a zjistí, že tě potřebuje.</div>
